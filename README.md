@@ -9,4 +9,5 @@ I am currently working on my Master's thesis in Neural connectivity during image
 My pinned repositories are below and they showcase a mix of coursework, master's work, and collaborative projects across ML, data, and human-centered AI.
 
 LinkedIn: linkedin.com/in/irene-verria
+
 Mail: irene.verria16@gmail.com
